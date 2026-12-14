@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>WebSutra: one sentence in, a finished website out</title>
+<meta name="description" content="WebSutra turns one sentence into a finished website: brief, design system, truthful copy, pages, checks on phone and desktop, then hand-over on your yes.">
+<meta name="theme-color" content="#08090c">
+<link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="mark" href="#top" aria-label="WebSutra, back to top"><span class="mark-glyph" aria-hidden="true"></span>WebSutra</a>
+  <nav aria-label="Sections">
+    <a href="#build">How it builds</a>
+    <a href="#examples">Examples</a>
+    <a href="#rules">Rules</a>
+    <a href="#after">After hand-over</a>
+  </nav>
+  <a class="btn btn-solid btn-sm" href="#buy">Get early access</a>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <h1 id="hero-title"><span class="line">One sentence in.</span> <span class="line">A finished website out.</span></h1>
+    <p class="lede">WebSutra plans, designs, writes, builds and checks a whole website from what you type, asks you at most one question, and hands it over only when you say yes.</p>
+    <div class="prompt">
+      <span class="prompt-caret" aria-hidden="true">&gt;</span>
+      <span class="prompt-text" id="promptText">A site for my pottery studio. Calm, warm, a booking button.</span>
+      <span class="prompt-cursor" aria-hidden="true"></span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="#buy">Get early access</a>
+      <a class="btn btn-ghost" href="#build">See a site being built</a>
+    </div>
+  </div>
+
+  <div class="forge" id="forge" data-phase="flat" data-theme="clay" aria-hidden="true">
+    <div class="forge-tilt" id="forgeTilt">
+      <div class="fstack">
+        <div class="fl fl-surface" data-n="surface"><span class="tag">surface</span></div>
+        <div class="fl fl-layout" data-n="layout"><span class="tag">layout</span>
+          <i class="g g1"></i><i class="g g2"></i><i class="g g3"></i><i class="g g4"></i><i class="g g5"></i><i class="g g6"></i>
+        </div>
+        <div class="fl fl-media" data-n="media"><span class="tag">media</span>
+          <div class="md md-clay"><svg viewBox="0 0 100 100"><path d="M38 20h24v6c0 4 14 10 14 30 0 18-10 28-26 28S24 74 24 56c0-20 14-26 14-30z" fill="currentColor"/><ellipse cx="50" cy="20" rx="13" ry="3" fill="#00000033"/></svg></div>
+          <div class="md md-mono"><i></i><i></i><i></i><i></i></div>
+          <div class="md md-run"><div class="phone"><svg viewBox="0 0 60 110"><path d="M12 92 C 10 70, 30 74, 28 56 S 46 40, 40 22 S 22 14, 18 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="12" cy="92" r="3.6" fill="currentColor"/><circle cx="18" cy="24" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></div>
+          <div class="md md-thali"><i class="plate"></i><i class="k k1"></i><i class="k k2"></i><i class="k k3"></i><i class="k k4"></i><i class="k k5"></i></div>
+        </div>
+        <div class="fl fl-type" data-n="type"><span class="tag">type</span>
+          <p class="f-brand" id="fBrand">Kiln &amp; Clay</p>
+          <p class="f-links" id="fLinks"><span>Classes</span><span>Visit</span><span>About</span></p>
+          <p class="f-h" id="fH">Hand-built pots, slow evenings.</p>
+          <p class="f-p" id="fP">Small wheel and hand-building classes for beginners.</p>
+        </div>
+        <div class="fl fl-comp" data-n="components"><span class="tag">components</span>
+          <span class="f-btn" id="fBtn">Book a class</span>
+          <span class="f-card c1"><b id="fC1">Wheel basics</b></span>
+          <span class="f-card c2"><b id="fC2">Hand-building</b></span>
+          <span class="f-card c3"><b id="fC3">Glaze night</b></span>
+        </div>
+      </div>
+    </div>
+    <p class="forge-cap"><span id="forgeCap">Design example · local business</span></p>
+  </div>
+</section>
+
+<!-- ============ BUILD (pinned) ============ -->
+<section class="build" id="build" aria-labelledby="build-title">
+  <div class="build-pin">
+    <div class="build-text">
+      <h2 id="build-title">Watch a sentence become a site</h2>
+      <ol class="stages" id="stages">
+        <li class="stage is-on"><span class="stage-n">1</span><h3>It reads the brief</h3>
+          <p>Site type, audience, the one action a visitor should take, pages, look. Anything missing is asked in one message. Tell it not to ask, and it picks sensible defaults.</p></li>
+        <li class="stage"><span class="stage-n">2</span><h3>It locks one design system</h3>
+          <p>One display face, one text face, one accent, a type scale, spacing and motion rules, drawn from the subject's own world. Every later page follows it.</p></li>
+        <li class="stage"><span class="stage-n">3</span><h3>It writes the words first</h3>
+          <p>A headline that says what is offered and to whom, buttons that name the result. Prices, names and numbers only come from you; unknowns stay as marked gaps.</p></li>
+        <li class="stage"><span class="stage-n">4</span><h3>It builds the pages</h3>
+          <p>Fast pages with meaningful structure, keyboard access and motion that respects reduced-motion settings. Your existing site is never overwritten.</p></li>
+        <li class="stage"><span class="stage-n">5</span><h3>It proves the work</h3>
+          <p>Automated checks on every page, then phone and desktop widths: no sideways scroll, readable contrast, large tap targets, every link and button tried.</p></li>
+        <li class="stage"><span class="stage-n">6</span><h3>It waits for your yes</h3>
+          <p>You get a preview, the checks it ran and the gaps only you can fill. Change something, take a zip, or put it online. Nothing goes live without your yes.</p></li>
+      </ol>
+      <div class="rail" role="group" aria-label="Jump to a build stage">
+        <button type="button" class="rail-dot is-on" data-go="0" aria-label="Stage 1: brief"></button>
+        <button type="button" class="rail-dot" data-go="1" aria-label="Stage 2: design system"></button>
+        <button type="button" class="rail-dot" data-go="2" aria-label="Stage 3: words"></button>
+        <button type="button" class="rail-dot" data-go="3" aria-label="Stage 4: build"></button>
+        <button type="button" class="rail-dot" data-go="4" aria-label="Stage 5: proof"></button>
+        <button type="button" class="rail-dot" data-go="5" aria-label="Stage 6: hand-over"></button>
+      </div>
+    </div>
+
+    <div class="stage3d" aria-hidden="true">
+      <div class="stack" id="stack">
+        <div class="layer l-brief" data-l="0">
+          <div class="brief">
+            <p class="brief-q">&gt; A site for my pottery studio. Calm, warm, a booking button.</p>
+            <dl>
+              <div><dt>type</dt><dd>local business</dd></div>
+              <div><dt>action</dt><dd>book a class</dd></div>
+              <div><dt>look</dt><dd>calm, warm, earthy</dd></div>
+              <div><dt>missing</dt><dd>class times, asked once</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="layer l-system" data-l="1">
+          <div class="sys-band"></div><div class="sys-bg"></div>
+          <div class="sys-card c1"></div><div class="sys-card c2"></div><div class="sys-card c3"></div>
+          <div class="sys-key"><span class="sw s1"></span><span class="sw s2"></span><span class="sw s3"></span><span class="specimen">Aa</span></div>
+        </div>
+        <div class="layer l-words" data-l="2">
+          <p class="w-nav"><b>Kiln &amp; Clay</b><span>Classes</span><span>Visit</span></p>
+          <p class="w-h">Hand-built pots, slow evenings.</p>
+          <p class="w-p">Small wheel and hand-building classes for beginners.</p>
+          <p class="w-btn">Book a class</p>
+          <p class="w-gap">[PLACE<span></span>HOLDER: class times]</p>
+          <p class="w-c w1">Wheel</p><p class="w-c w2">Glaze</p><p class="w-c w3">Studio</p>
+        </div>
+        <div class="layer l-build" data-l="3">
+          <span class="b-nav"></span><span class="b-hero"></span><span class="b-img"><i></i></span>
+          <span class="b-col k1"></span><span class="b-col k2"></span><span class="b-col k3"></span>
+        </div>
+        <div class="layer l-proof" data-l="4">
+          <span class="tick t1">375 px · no sideways scroll</span>
+          <span class="tick t2">contrast 4.5 : 1</span>
+          <span class="tick t3">tap targets 44 px</span>
+          <span class="tick t4">all links tried</span>
+        </div>
+        <div class="layer l-hand" data-l="5">
+          <div class="ask"><span>Put it online?</span><b>Waiting for your yes</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXAMPLES ============ -->
+<section class="examples" id="examples" aria-labelledby="ex-title">
+  <div class="ex-head">
+    <h2 id="ex-title">Four sentences. Four different websites.</h2>
+    <p>Each brief gets its own design system, not a reskinned template. These are design examples made for this page; the businesses are fictional.</p>
+  </div>
+
+  <div class="ex-grid">
+    <!-- 1: local business -->
+    <figure class="ex">
+      <div class="ex-frame">
+        <div class="chrome"><i></i><i></i><i></i><span>design example</span></div>
+        <div class="site s-clay">
+          <div class="sc-nav"><b>Kiln &amp; Clay</b><span>Classes</span><span>Visit</span><em>Book a class</em></div>
+          <div class="sc-hero">
+            <div class="sc-copy"><p class="sc-h">Hand-built pots, slow evenings.</p><p class="sc-p">Small wheel and hand-building classes for beginners, in a quiet studio.</p><em>Book a class</em></div>
+            <div class="sc-arch"><svg viewBox="0 0 100 100"><path d="M38 20h24v6c0 4 14 10 14 30 0 18-10 28-26 28S24 74 24 56c0-20 14-26 14-30z" fill="#3b2619"/><path d="M30 52c8 4 32 4 40 0" stroke="#e9dccb" stroke-width="1.6" fill="none" opacity=".6"/></svg></div>
+          </div>
+          <div class="sc-row"><span><i></i>Wheel basics</span><span><i></i>Hand-building</span><span><i></i>Glaze night</span></div>
+        </div>
+      </div>
+      <figcaption><b>Local business</b><span>“A site for my pottery studio. Calm, warm, a booking button.”</span></figcaption>
+    </figure>
+
+    <!-- 2: portfolio -->
+    <figure class="ex">
+      <div class="ex-frame">
+        <div class="chrome"><i></i><i></i><i></i><span>design example</span></div>
+        <div class="site s-mono">
+          <div class="sm-nav"><b>Field Notes</b><span>Stories</span><span>Contact</span></div>
+          <p class="sm-h">FIELD<br>NOTES</p>
+          <div class="sm-grid"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i></div>
+          <p class="sm-cap"><span>Salt</span><span>Night shift</span><span>Harbour</span></p>
+        </div>
+      </div>
+      <figcaption><b>Portfolio</b><span>“A portfolio for a documentary photographer, mostly black and white.”</span></figcaption>
+    </figure>
+
+    <!-- 3: app landing -->
+    <figure class="ex">
+      <div class="ex-frame">
+        <div class="chrome"><i></i><i></i><i></i><span>design example</span></div>
+        <div class="site s-run">
+          <div class="sr-nav"><b>Stride</b><span>How it works</span><em>Get the app</em></div>
+          <div class="sr-body">
+            <div class="sr-copy"><p class="sr-h">Every run, mapped in one tap.</p><p class="sr-p">Start, run, stop. Your route draws itself.</p><em>Get the app</em></div>
+            <div class="sr-phone"><svg viewBox="0 0 60 110"><path d="M12 92 C 10 70, 30 74, 28 56 S 46 40, 40 22 S 22 14, 18 24" fill="none" stroke="#d9ff43" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="92" r="3.6" fill="#d9ff43"/><circle cx="18" cy="24" r="3.6" fill="none" stroke="#fff" stroke-width="2"/></svg><span>Morning loop</span></div>
+          </div>
+        </div>
+      </div>
+      <figcaption><b>App landing page</b><span>“A landing page for a running app with one download button.”</span></figcaption>
+    </figure>
+
+    <!-- 4: restaurant -->
+    <figure class="ex">
+      <div class="ex-frame">
+        <div class="chrome"><i></i><i></i><i></i><span>design example</span></div>
+        <div class="site s-thali">
+          <div class="st-nav"><b>Thali House</b><span>Menu</span><span>Find us</span></div>
+          <div class="st-body">
+            <div class="st-plate"><i class="plate"></i><i class="k k1"></i><i class="k k2"></i><i class="k k3"></i><i class="k k4"></i><i class="k k5"></i></div>
+            <div class="st-copy"><p class="st-h">Sunday thali, every day.</p>
+              <ul><li>Sambar</li><li>Avial</li><li>Lemon rice</li><li>Payasam</li></ul>
+              <em>Book a table</em></div>
+          </div>
+        </div>
+      </div>
+      <figcaption><b>Restaurant</b><span>“A menu and table booking page for a small family restaurant.”</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ RULES ============ -->
+<section class="rules" id="rules" aria-labelledby="rules-title">
+  <div class="rules-head">
+    <h2 id="rules-title">A generator that refuses to make things up</h2>
+    <p>Most site builders fill gaps with invented praise and round numbers. Flip the switch to see what WebSutra does with the same draft.</p>
+  </div>
+  <div class="truth">
+    <div class="truth-card" id="truthCard" data-mode="draft">
+      <div class="truth-bar"><span></span><span></span><span></span></div>
+      <p class="tl tl-h">Hand-built pots, slow evenings.</p>
+      <p class="tl"><span class="fake">Trusted by 10,000+ happy potters</span><span class="real" data-ph="who has taken a class, in your words"></span></p>
+      <p class="tl"><span class="fake">“The best studio in the city.” Anna R.</span><span class="real" data-ph="a real quote, with permission"></span></p>
+      <p class="tl"><span class="fake">Classes from $19</span><span class="real" data-ph="class prices"></span></p>
+      <p class="tl tl-btn">Book a class</p>
+    </div>
+    <div class="switch-wrap">
+      <button type="button" class="switch" id="truthSwitch" role="switch" aria-checked="false" aria-labelledby="switchLbl"><span class="switch-knob"></span></button>
+      <span id="switchLbl" class="switch-lbl">Apply WebSutra's rules</span>
+      <p class="switch-note" id="truthNote">Draft: three claims nobody gave it.</p>
+    </div>
+  </div>
+  <ul class="laws" aria-label="What it will never do">
+    <li tabindex="0"><span class="law">Never invents a fact.</span><span class="why">Prices, names, quotes and numbers come only from you. A gap stays visible until you fill it.</span></li>
+    <li tabindex="0"><span class="law">Never goes live alone.</span><span class="why">Publishing, deploying and sending each wait for an explicit yes in the chat.</span></li>
+    <li tabindex="0"><span class="law">Never overwrites your site.</span><span class="why">A redesign happens in a new branch or folder, and old page addresses are kept or redirected.</span></li>
+    <li tabindex="0"><span class="law">Never copies closed work.</span><span class="why">Outside code only under permissive open licences, each credited. Ideas from elsewhere are rebuilt, never copied.</span></li>
+  </ul>
+</section>
+
+<!-- ============ AFTER ============ -->
+<section class="after" id="after" aria-labelledby="after-title">
+  <div class="after-head">
+    <h2 id="after-title">It stays useful after the hand-over</h2>
+    <p>Ask in plain words. Try a request below, or move through the list with the arrow keys.</p>
+  </div>
+  <div class="palette" id="palette">
+    <label class="pal-in">
+      <span class="sr">Filter requests</span>
+      <span aria-hidden="true" class="pal-caret">&gt;</span>
+      <input type="text" id="palInput" placeholder="undo the last change" autocomplete="off" spellcheck="false" aria-controls="palList" aria-describedby="palHint">
+    </label>
+    <ul class="pal-list" id="palList" role="listbox" aria-label="Things you can ask for">
+      <li role="option" data-a="Every change is saved as a version first. Go back to any earlier one.">Undo, or see older versions</li>
+      <li role="option" data-a="Opens a simple text editor on your computer, so you can change the words yourself.">Edit the text myself</li>
+      <li role="option" data-a="Adds a shop page from your product names, prices and payment links. No cart, no stock to manage.">Sell my products</li>
+      <li role="option" data-a="Places your own photos, adds sizes and descriptions, and shrinks heavy files.">Add or fix images</li>
+      <li role="option" data-a="Connects the contact form to the form service you choose and updates the privacy note.">Make the form really send</li>
+      <li role="option" data-a="Finds a few competitors and writes down what each does and how your site differs.">Compare competitors</li>
+      <li role="option" data-a="Prepares search and social tags, a sitemap and a 404 page, then publishes to your host after your yes.">Put it online</li>
+      <li role="option" data-a="Changes only what you asked, then runs every check again.">Change one section</li>
+    </ul>
+    <p class="pal-out" id="palOut" aria-live="polite">Every change is saved as a version first. Go back to any earlier one.</p>
+    <p class="sr" id="palHint">Type to filter, use up and down arrows to choose.</p>
+  </div>
+</section>
+
+<!-- ============ BUY ============ -->
+<section class="buy" id="buy" aria-labelledby="buy-title">
+  <h2 id="buy-title"><span>Pricing opens</span> <span>at launch.</span></h2>
+  <p class="buy-sub">WebSutra is in its final checks. Early access opens first; the price will be shown here before you pay anything.</p>
+  <a class="btn btn-ink" href="#buy" aria-describedby="ownerNote">Get early access</a>
+  <p class="owner-note" id="ownerNote">[PLACEHOLDER: checkout link]</p>
+  <p class="req">Requirements: runs inside Claude Code, with your own plan.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-line">A SUTRA INTELLIGENCE product · Created by Rishav Mishra</p>
+  <ul class="foot-links">
+    <li><a href="https://rishavm713-create.github.io/sutra-intelligence-site/">Sutra Intelligence</a></li>
+    <li><a href="https://rishavm713-create.github.io/token-zombie/">Token Zombie</a></li>
+    <li><a href="https://editsutra.github.io/">EditSutra</a></li>
+    <li><a href="https://rishavm713-create.github.io/">Rishav Mishra</a></li>
+  </ul>
+</footer>
+
+<script src="app.js?v=10"></script>
+</body>
+</html>
