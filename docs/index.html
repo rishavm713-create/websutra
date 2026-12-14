@@ -1,126 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WebSutra: One sentence in. A website out.</title>
-<meta name="description" content="WebSutra turns one sentence into a finished website, inside Claude Code.">
-<link rel="preload" href="fonts/InstrumentSans-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebSutra: prompt to finished website</title>
+<meta name="description" content="WebSutra is a skill for Claude Code. It asks only what is missing, writes truthful copy, builds the pages, checks them on phone and desktop, and waits for your yes before anything goes online.">
+<meta name="theme-color" content="#030d1c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
-<div class="wash" aria-hidden="true"></div>
-
-<header class="nav">
-  <a class="brand" href="#top" aria-label="WebSutra home">WebSutra</a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#examples">Examples</a>
-    <a href="#how">How it works</a>
-    <a href="#buy">Buy</a>
-  </nav>
-</header>
-
-<main id="top">
-
-  <section class="hero">
-    <h1>One sentence in.<br>A website out.</h1>
-    <p class="lede">Describe it in plain words. WebSutra builds the whole site.</p>
-  </section>
-
-  <section class="stage" aria-labelledby="demo-label">
-    <p class="demo-tag" id="demo-label">Demo. WebSutra runs inside Claude Code, not on this page.</p>
-
-    <div class="prompt-box" id="promptBox">
-      <div class="prompt-bar">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <span class="prompt-title">Your sentence</span>
-      </div>
-      <div class="prompt-input" aria-live="polite">
-        <span id="typed"></span><span class="caret" aria-hidden="true"></span>
-      </div>
-      <div class="site-frame" id="siteFrame" aria-label="Demo website built from the sentence">
-        <div class="site">
-          <div class="site-nav">
-            <span class="site-logo">VOLT</span>
-            <span class="site-navlinks"><span>Ride</span><span>Specs</span><span>Story</span></span>
-          </div>
-          <div class="site-hero">
-            <img class="city" src="img/night-ride.jpg" alt="">
-            <div class="site-copy">
-              <p class="site-kicker">The Volt One</p>
-              <h2 class="site-h">Loud by design.</h2>
-              <p class="site-p">Low. Loud. Ready. Built for the road after dark.</p>
-              <div class="site-actions">
-                <span class="site-btn">Pre-order now</span>
-                <span class="site-ghost">See the bike</span>
-              </div>
-            </div>
-          </div>
-          <div class="site-strip">
-            <span>Sample copy</span><span>Pre-order open</span><span>Ships on request</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="examples" id="examples" aria-labelledby="ex-title">
-    <h2 id="ex-title">Examples</h2>
-    <p class="small">These are illustrative mock-ups. They are not real client sites.</p>
-    <div class="cards">
-      <figure class="card">
-        <div class="thumb t1" aria-hidden="true"><span></span></div>
-        <figcaption>Coffee roaster, launch week<small>Example mock-up</small></figcaption>
-      </figure>
-      <figure class="card">
-        <div class="thumb t2" aria-hidden="true"><span></span></div>
-        <figcaption>Dance studio, autumn class<small>Example mock-up</small></figcaption>
-      </figure>
-      <figure class="card">
-        <div class="thumb t3" aria-hidden="true"><span></span></div>
-        <figcaption>Indie game, wishlist page<small>Example mock-up</small></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="cta-line">
-    <p>Start with one sentence.</p>
-    <a class="btn" href="#buy">Get WebSutra</a>
-  </section>
-
-  <section class="how" id="how" aria-labelledby="how-title">
-    <h2 id="how-title">How it works</h2>
-    <ol class="steps">
-      <li><span class="num">1</span><h3>Write one sentence</h3><p>Say what the site is for and who it is for.</p></li>
-      <li><span class="num">2</span><h3>Review the draft</h3><p>WebSutra builds it in Claude Code. You see the full site before anything is final.</p></li>
-      <li><span class="num">3</span><h3>Say yes to publish</h3><p>Nothing goes live until you say yes.</p></li>
-    </ol>
-  </section>
-
-  <section class="rules" aria-labelledby="rules-title">
-    <h2 id="rules-title">Rules</h2>
-    <ul>
-      <li>It never invents facts. Prices, dates and claims come from you.</li>
-      <li>It never goes live without your yes.</li>
-    </ul>
-  </section>
-
-  <section class="buy" id="buy" aria-labelledby="buy-title">
-    <h2 id="buy-title">Buy</h2>
-    <div class="price-card">
-      <p class="price">₹999</p>
-      <p class="small">Paid once. Works inside Claude Code.</p>
-      <p class="small"><strong>Checkout opens soon.</strong></p>
-    </div>
-  </section>
-
+<body class="websutra">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="index.html"><span class="wm ">Web<b>Sutra</b></span></a><nav aria-label="Main"><ul><li><a href="index.html#does">Features</a></li><li><a href="index.html#requirements">Before you buy</a></li><li><a href="index.html#pricing">Price</a></li><li><a href="index.html#faq">FAQ</a></li></ul></nav></div></header>
+<main id="main">
+<div class="hero"><div class="wrap split">
+<div>
+<p class="logo"><span class="wm big">Web<b>Sutra</b></span></p>
+<h1>One prompt in. A finished website out.</h1>
+<p class="lead">WebSutra is a skill for Claude Code. It asks only what is missing, writes truthful copy, builds the pages, checks them on phone and desktop, and waits for your yes before anything goes online.</p>
+<p class="actions"><button type="button" class="btn solid " data-buy="websutra" disabled>Checkout opens soon</button><a class="btn" href="#does">See every feature</a></p>
+<p class="fine">₹999 one time. Licence key by email after payment.</p>
+</div>
+<figure class="term"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>websutra: the steps</span></div><pre tabindex="0" aria-label="websutra: the steps"><code><span class="c">$ /plugin marketplace add /path/to/websutra</span><span class="d">add the unzipped folder</span><span class="c">$ /plugin install websutra@websutra</span><span class="d">install the skill</span><span class="c">$ /websutra</span><span class="d">brief, design, words, build, checks, hand-over</span><span class="c">$ python3 check.py SITE</span><span class="d">proof gate: exit 0 means pass</span><span class="c">$ node browser_check.mjs SITE</span><span class="d">phone and desktop test</span><span class="c">$ python3 history.py SITE save "what"</span><span class="d">a version you can return to</span></code></pre><figcaption>Real commands from the product. The short notes are ours.</figcaption></figure>
+</div></div>
+<section id="best"><div class="wrap"><h2>Why WebSutra</h2><div class="cards"><article class="card"><h3>One round of questions, then it builds</h3><p>It works out the site type, audience, main action, pages and look from your prompt. Only real gaps are asked, once.</p></article><article class="card"><h3>No invented facts</h3><p>Prices, names, numbers, quotes and logos come only from you. A missing fact shows as a clear placeholder.</p></article><article class="card"><h3>It proves the site before handing it over</h3><p>Its own checker, a browser test at phone and desktop widths, and passes for contrast, search basics and generic AI look.</p></article></div></div></section>
+<section id="how" class="band"><div class="wrap"><h2>How it works</h2><ol class="steps"><li><h3>Say what you want</h3><p>In Claude Code, in your website folder, type /websutra and describe the site.</p></li><li><h3>Answer once</h3><p>If something is missing it asks in one message. Then it builds and checks.</p></li><li><h3>Choose</h3><p>Look at the preview. Ask for changes, take a zip, or say yes to deploy.</p></li></ol><ol class="flow" aria-label="The flow, in order"><li class="">Your prompt</li><li class="">Gaps asked once</li><li class="">Design and copy</li><li class="">Pages built</li><li class="">Checks</li><li class="yes">Your yes</li><li class="">Online</li></ol></div></section>
+<section id="does"><div class="wrap"><h2>Everything it does</h2><div class="groups"><section class="group"><h3>Plan and write</h3><ul class="ticks"><li>Brief from your prompt, one round of questions at most</li><li>A look at comparable sites, for ideas only, never copying</li><li>One locked design file: fonts, one accent colour, spacing, motion</li><li>All copy written before any layout, in plain words</li><li>Optional design skills from their original authors, installed only on your yes</li></ul></section><section class="group"><h3>Build</h3><ul class="ticks"><li>Ready sections: photo or video hero, feature showcase, scroll story, gallery, menu or prices, FAQ, form</li><li>Page sets for a product launch, a studio or a local business</li><li>Plain HTML, CSS and a little JavaScript by default; Astro or Next.js when the job needs it</li><li>Motion switches off for visitors who ask for reduced motion</li><li>Free photo finder that lists options without downloading</li></ul></section><section class="group"><h3>Check</h3><ul class="ticks"><li>Proof checker that must pass before hand-over</li><li>Browser test at both widths: overflow, tap size, contrast, console errors</li><li>Contrast, search-result and AI-slop scripts</li><li>A fresh-eyes review by an agent that did not build it, where available</li></ul></section><section class="group"><h3>Change and keep</h3><ul class="ticks"><li>Ask for changes in words</li><li>Visual text editor that runs only on your computer</li><li>Version history: save, list, undo</li><li>Redesign from your own live site, with a list of old addresses the new one dropped</li><li>Image sizing, lazy loading and shrinking</li></ul></section><section class="group"><h3>Sell and go live</h3><ul class="ticks"><li>Shop page with your own payment links (no cart, no stock)</li><li>Forms that deliver to your form service or Netlify</li><li>Share picture and app icon</li><li>Sitemap, robots file, 404 page and a zip; packaging is refused if a known secret key is found</li><li>Zip it, or deploy to GitHub Pages, Vercel, Netlify or Cloudflare Pages on your yes</li></ul></section></div></div></section>
+<section id="requirements" class="band"><div class="wrap two">
+<div class="box"><h2>What you need</h2><ul class="ticks"><li>Claude Code with your own Claude plan (a separate cost)</li><li>Mac or Windows. Windows is untested</li><li>Python for the helper scripts</li><li>Node 22 or newer and Chrome for the browser test</li><li>Your own domain and host if you want it online</li></ul></div>
+<div class="box not"><h2>What it does not do</h2><ul class="crosses"><li>It does not include a domain, hosting or an AI subscription</li><li>No cart, stock or login system from the shop page</li><li>It does not promise rankings, visitors or sales</li><li>AI-written copy can be wrong: read it before you publish</li><li>The design skills it can install are not bundled and keep their own licences</li></ul></div>
+</div></section>
+<section id="pricing"><div class="wrap price-wrap"><div class="price-card">
+<p class="logo"><span class="wm ">Web<b>Sutra</b></span></p>
+<p class="price">₹999<span>one time</span></p>
+<ul class="ticks"><li>The full product as a zip file</li><li>One person, one purchase</li><li>Licence key by email after payment</li></ul>
+<p class="actions"><button type="button" class="btn solid wide" data-buy="websutra" disabled>Checkout opens soon</button></p>
+<p class="fine">AI subscriptions, domains and other services are not included. <a href="terms.html">Terms</a> and <a href="refund.html">refunds</a> are drafts.</p>
+</div>
+<div class="keybox"><h2>Your licence key</h2><p>Your licence key arrives by email after payment. Activate once, in the unzipped WebSutra folder:<code>python3 skills/websutra/scripts/licence.py activate YOUR-KEY</code>One purchase covers one person, and you may use WebSutra for your clients' sites too.</p></div></div></section>
+<section id="faq" class="band"><div class="wrap narrow"><h2>Questions</h2><details><summary>Do I need to code?</summary><p>No coding to get a site. You do need to use Claude Code and run two install commands.</p></details><details><summary>Can I use it for client work?</summary><p>Yes. The licence lets you use it for your own work, including client work. You may not resell or share WebSutra itself.</p></details><details><summary>Will it publish my site by itself?</summary><p>No. It never deploys, publishes, buys a domain or sends anything without your yes.</p></details><details><summary>Can it redesign my current site?</summary><p>Yes, from your own live address. It reads static HTML, so some sites need reading in the browser.</p></details></div></section>
 </main>
-
-<footer class="foot">
-  <p>A SUTRA INTELLIGENCE product · Created by Rishav Mishra</p>
-</footer>
-
-<script src="app.js"></script>
+<footer><div class="wrap">
+<ul><li><a href="terms.html">Terms (draft)</a></li><li><a href="privacy.html">Privacy (draft)</a></li><li><a href="refund.html">Refunds (draft)</a></li></ul>
+<p data-support>A support contact has not been listed yet.</p>
+<p>Sutra Intelligence, created by Rishav Mishra.</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
