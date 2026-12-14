@@ -2,21 +2,31 @@
 
 **One prompt in, a finished website out, designed so it does not look AI-generated.**
 
-WebSutra is a plugin for Claude Code. You need your own Claude Code account.
+[Product page](https://rishavm713-create.github.io/websutra/)
 
-## What it does
+## Features
 
-1. Asks only what is missing, in one round.
-2. Locks a design system, writes truthful copy, builds the pages.
-3. Previews and checks them on phone and desktop.
-4. You choose: change, zip or deploy.
+- One round of questions at most, only for what is missing
+- A locked design system before any page is built, with truthful copy (no invented prices, names or quotes)
+- Ready sections: photo or video hero, feature showcase, scroll story, gallery, menu, FAQ, contact form
+- Automated checks plus phone and desktop review
+- Visual text editor, version history and a simple shop page
+- Redesign of your own live site, listing old addresses the new one dropped
+- Image and form fixes, competitor notes, and deploy only on your yes
+- Optional design skills installed from their authors, only after you agree
 
-It never invents prices, names or quotes; unknowns stay marked. It also has a visual text editor, version history, a simple shop page and redesign of your existing site.
+## You need
 
-## How to get it
+Claude Code with your own account, and Python 3. Built for Mac and Windows; Windows is not yet tested.
 
-Paid software, not open source. After payment you receive the plugin and a licence key by email. Price and checkout link: not yet published.
+## Price
 
-This repository holds the description and website only, not the product.
+**₹999, one time.** Checkout is not open yet.
 
-A SUTRA INTELLIGENCE product · Created by Rishav Mishra
+After payment you receive the download and your own licence key by email. The program runs only with that key.
+
+## Licence
+
+Paid software, not open source. This repository holds the description and website only, not the product.
+
+A Sutra Intelligence product, created by Rishav Mishra.
