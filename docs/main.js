@@ -10,7 +10,7 @@
     a.className = el.className;
     a.href = url;
     a.rel = "noopener noreferrer";
-    a.textContent = "Buy " + names[id] + " for ₹999";
+    a.textContent = "Buy " + names[id];
     el.replaceWith(a);
   });
 

@@ -13,7 +13,7 @@
 - Visual text editor, version history and a simple shop page
 - Redesign of your own live site, listing old addresses the new one dropped
 - Image and form fixes, competitor notes, and deploy only on your yes
-- Optional design skills installed from their authors, only after you agree
+- A default design stack (Hallmark, the taste skill, Impeccable, unslop) installed from their authors, after one yes from you
 
 ## You need
 
