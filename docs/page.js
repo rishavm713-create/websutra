@@ -36,6 +36,13 @@
   if (!reduce) { board.dataset.s = 1; stat.textContent = words[0]; }
   else steps.forEach(function (s) { s.classList.add("on"); });
 
+  /* smooth scroll (Lenis, MIT); off when the visitor asks for reduced motion */
+  if (!reduce && window.Lenis) {
+    var ls = new Lenis({ anchors: true, lerp: 0.12 });
+    (function r(t) { ls.raf(t); requestAnimationFrame(r); })(performance.now());
+    ls.on("scroll", function () { onScroll(); });
+  }
+
   var tick = false;
   function onScroll() { if (tick) return; tick = true; requestAnimationFrame(function () { tick = false; if (!reduce) { strike(); how(); } }); }
   addEventListener("scroll", onScroll, { passive: true }); addEventListener("resize", onScroll);
